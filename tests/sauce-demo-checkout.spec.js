@@ -36,6 +36,7 @@ test('complete a Sauce Demo purchase using POM', async ({ page }) => {
   await expect(inventoryPage.productCard(product.name).getByRole('button', { name: 'Remove' })).toBeVisible();
   console.log('Action: Opening the cart');
   await inventoryPage.openCart();
+  console.log("Test")
 
   // Verify the cart preserves the selected product name and price.
   console.log('Validation: Confirming the cart page is displayed');

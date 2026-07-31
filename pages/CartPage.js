@@ -16,6 +16,7 @@ class CartPage {
     return {
       name: await cartItem.locator('.inventory_item_name').textContent(),
       price: await cartItem.locator('.inventory_item_price').textContent(),
+      //test1
     };
   }
 
